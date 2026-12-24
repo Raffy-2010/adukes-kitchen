@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10100f">
+
+    <title>Aduke's Kitchen | Good Food, Great Mood</title>
+    <meta name="description" content="Discover delicious meals at Aduke's Kitchen. Explore our menu and order your favourites directly through WhatsApp.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div class="loader" id="loader">
+        <div class="loader-logo">A</div>
+        <p>ADUKE'S KITCHEN</p>
+        <span>Preparing something delicious...</span>
+    </div>
+
+    <!-- BACKGROUND EFFECTS -->
+    <div class="background-effects">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header class="header" id="header">
+
+        <a href="#home" class="brand">
+            <img src="aduke-logo.png" alt="Aduke's Kitchen logo">
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#menu">Our Menu</a>
+            <a href="#how-to-order">How to Order</a>
+            <a href="#about">Our Story</a>
+            <a href="#offers">Specials</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+
+            <a href="#menu" class="order-button">
+                Explore Menu <span>↗</span>
+            </a>
+
+            <button class="cart-button" id="cartButton">
+                My Order <span id="cartCount">0</span>
+            </button>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+                    <span class="label-icon">✦</span>
+                    THE ADUKE'S KITCHEN EXPERIENCE
+                </div>
+
+                <h1>
+                    A Taste Worth
+                    <span>Coming Back For.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Great food, unforgettable flavour and meals
+                    prepared to make every moment special.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#menu" class="primary-button">
+                        Discover Our Menu <span>↗</span>
+                    </a>
+
+                    <a href="#about" class="secondary-button">
+                        Our Story <span>→</span>
+                    </a>
+
+                </div>
+
+                <div class="hero-footer">
+                    <span></span>
+                    GOOD FOOD. GREAT MOOD.
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="hero-image-frame">
+
+                    <img
+                        src="rice-chicken.webp"
+                        alt="A delicious Aduke's Kitchen rice and chicken meal"
+                        class="hero-image"
+                    >
+
+                    <div class="image-caption">
+                        <span>✦</span>
+                        MADE WITH LOVE
+                    </div>
+
+                </div>
+
+                <div class="floating-tag tag-top">
+                    FRESHLY PREPARED
+                </div>
+
+                <div class="floating-tag tag-bottom">
+                    FLAVOUR IN EVERY BITE
+                </div>
+
+            </div>
+
+            <div class="hero-decoration decoration-one">✳</div>
+            <div class="hero-decoration decoration-two">✦</div>
+
+        </section>
+
+        <!-- FEATURES -->
+        <section class="features">
+
+            <div class="feature">
+                <span class="feature-icon">✧</span>
+                <div>
+                    <h3>Fresh & Quality</h3>
+                    <p>Carefully prepared meals</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <span class="feature-icon">♨</span>
+                <div>
+                    <h3>Great Flavour</h3>
+                    <p>Made for your cravings</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <span class="feature-icon">◎</span>
+                <div>
+                    <h3>Two Locations</h3>
+                    <p>Ilorin & Malete</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <span class="feature-icon">↗</span>
+                <div>
+                    <h3>Easy Ordering</h3>
+                    <p>Order directly through WhatsApp</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- MENU SECTION -->
+        <section class="menu-section" id="menu">
+
+            <div class="section-heading">
+
+                <span class="section-label">MADE TO SATISFY</span>
+
+                <h2>
+                    Explore Our
+                    <span>Menu.</span>
+                </h2>
+
+                <p>
+                    Discover your favourites and find something
+                    delicious for every craving.
+                </p>
+
+            </div>
+
+            <div class="menu-categories">
+
+                <button class="category-button active" data-category="all">
+                    All Meals
+                </button>
+
+                <button class="category-button" data-category="rice">
+                    Rice Meals
+                </button>
+
+                <button class="category-button" data-category="chicken">
+                    Chicken
+                </button>
+
+                <button class="category-button" data-category="sides">
+                    Sides
+                </button>
+
+                <button class="category-button" data-category="pasta">
+                    Pasta
+                </button>
+
+            </div>
+
+            <div class="menu-grid">
+
+                <!-- CHICKEN AND FRIES -->
+                <article class="food-card" data-category="chicken">
+
+                    <div class="food-image">
+                        <img src="chicken-fries.webp" alt="Chicken and fries">
+                        <span class="food-tag">CUSTOMER FAVOURITE</span>
+                    </div>
+
+                    <div class="food-details">
+
+                        <h3>Chicken & Fries</h3>
+
+                        <p>
+                            Crispy chicken served with golden fries
+                            and delicious sauce.
+                        </p>
+
+                        <div class="food-bottom">
+                            <strong>₦3,500</strong>
+                        </div>
+
+                        <div class="food-order-controls">
+
+                            <label>Number of plates</label>
+
+                            <div class="quantity-stepper">
+
+                                <button type="button" class="quantity-decrease" aria-label="Decrease quantity">−</button>
+
+                                <input
+                                    type="number"
+                                    id="quantity-chicken"
+                                    class="food-quantity"
+                                    min="1"
+                                    max="99"
+                                    value="1"
+                                >
+
+                                <button type="button" class="quantity-increase" aria-label="Increase quantity">+</button>
+
+                            </div>
+
+                            <button class="add-to-cart"
+                                data-name="Chicken & Fries"
+                                data-price="3500">
+                                + Add to Basket
+                            </button>
+
+                        </div>
+
+                    </div>
+                </article>
+
+                <!-- RICE AND CHICKEN -->
+                <article class="food-card" data-category="rice">
+
+                    <div class="food-image">
+                        <img src="rice-chicken.webp" alt="Jollof rice and chicken">
+                    </div>
+
+                    <div class="food-details">
+
+                        <h3>Jollof / Fried Rice + Chicken</h3>
+
+                        <p>
+                            Smoky jollof or fried rice served
+                            with well-seasoned chicken.
+                        </p>
+
+                        <div class="food-order-controls">
+
+                            <label>Choose your plate size</label>
+
+                            <div class="rice-size-options">
+
+                                <button type="button"
+                                    class="rice-size-option active"
+                                    data-size="small">
+
+                                    <span>Small Plate</span>
+                                    <strong>₦2,800</strong>
+
+                                </button>
+
+                                <button type="button"
+                                    class="rice-size-option"
+                                    data-size="big">
+
+                                    <span>Big Plate</span>
+                                    <strong>₦3,300</strong>
+
+                                </button>
+
+                            </div>
+
+                            <select id="rice-size" class="food-size" hidden>
+                                <option value="small">Small Plate</option>
+                                <option value="big">Big Plate</option>
+                            </select>
+
+                            <label>Number of plates</label>
+
+                            <div class="quantity-stepper">
+
+                                <button type="button" class="quantity-decrease" aria-label="Decrease quantity">−</button>
+
+                                <input
+                                    type="number"
+                                    id="quantity-rice"
+                                    class="food-quantity"
+                                    min="1"
+                                    max="99"
+                                    value="1"
+                                >
+
+                                <button type="button" class="quantity-increase" aria-label="Increase quantity">+</button>
+
+                            </div>
+
+                            <button class="add-to-cart"
+                                data-name="Rice + Chicken (Small)"
+                                data-price="2800"
+                                data-rice-selector="rice-size">
+                                + Add to Basket
+                            </button>
+
+                        </div>
+
+                    </div>
+                </article>
+
+                <!-- SPAGHETTI -->
+                <article class="food-card" data-category="pasta">
+
+                    <div class="food-image">
+                        <img src="spaghetti-chicken.webp" alt="Spaghetti with chicken">
+                    </div>
+
+                    <div class="food-details">
+
+                        <h3>Spaghetti & Chicken</h3>
+
+                        <p>
+                            Deliciously seasoned spaghetti
+                            served with flavourful chicken.
+                        </p>
+
+                        <div class="food-bottom">
+                            <span class="price-note">PRICE AVAILABLE ON REQUEST</span>
+                        </div>
+
+                        <div class="food-order-controls">
+
+                            <label>Number of plates</label>
+
+                            <div class="quantity-stepper">
+
+                                <button type="button" class="quantity-decrease" aria-label="Decrease quantity">−</button>
+
+                                <input
+                                    type="number"
+                                    id="quantity-spaghetti"
+                                    class="food-quantity"
+                                    min="1"
+                                    max="99"
+                                    value="1"
+                                >
+
+                                <button type="button" class="quantity-increase" aria-label="Increase quantity">+</button>
+
+                            </div>
+
+                            <button class="add-to-cart"
+                                data-name="Spaghetti & Chicken"
+                                data-price="0">
+                                + Add to Basket
+                            </button>
+
+                        </div>
+
+                    </div>
+                </article>
+
+                <!-- PLANTAIN -->
+                <article class="food-card" data-category="sides">
+
+                    <div class="food-image">
+                        <img src="plantain.webp" alt="Fried plantain">
+                    </div>
+
+                    <div class="food-details">
+
+                        <h3>Plantain</h3>
+
+                        <p>
+                            Golden fried plantain, a delicious
+                            addition to your meal.
+                        </p>
+
+                        <div class="food-bottom">
+                            <strong>₦500</strong>
+                        </div>
+
+                        <div class="food-order-controls">
+
+                            <label>Number of portions</label>
+
+                            <div class="quantity-stepper">
+
+                                <button type="button" class="quantity-decrease" aria-label="Decrease quantity">−</button>
+
+                                <input
+                                    type="number"
+                                    id="quantity-plantain"
+                                    class="food-quantity"
+                                    min="1"
+                                    max="99"
+                                    value="1"
+                                >
+
+                                <button type="button" class="quantity-increase" aria-label="Increase quantity">+</button>
+
+                            </div>
+
+                            <button class="add-to-cart"
+                                data-name="Plantain"
+                                data-price="500">
+                                + Add to Basket
+                            </button>
+
+                        </div>
+
+                    </div>
+                </article>
+
+                <!-- SALAD -->
+                <article class="food-card" data-category="sides">
+
+                    <div class="food-image">
+                        <img src="salad.webp" alt="Fresh salad">
+                    </div>
+
+                    <div class="food-details">
+
+                        <h3>Salad</h3>
+
+                        <p>
+                            A refreshing side to complement
+                            your favourite meal.
+                        </p>
+
+                        <div class="food-bottom">
+                            <strong>₦500</strong>
+                        </div>
+
+                        <div class="food-order-controls">
+
+                            <label>Number of portions</label>
+
+                            <div class="quantity-stepper">
+
+                                <button type="button" class="quantity-decrease" aria-label="Decrease quantity">−</button>
+
+                                <input
+                                    type="number"
+                                    id="quantity-salad"
+                                    class="food-quantity"
+                                    min="1"
+                                    max="99"
+                                    value="1"
+                                >
+
+                                <button type="button" class="quantity-increase" aria-label="Increase quantity">+</button>
+
+                            </div>
+
+                            <button class="add-to-cart"
+                                data-name="Salad"
+                                data-price="500">
+                                + Add to Basket
+                            </button>
+
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+
+            <a href="#how-to-order" class="view-menu-button">
+                How to Order →
+            </a>
+
+        </section>
+
+        <!-- HOW TO ORDER -->
+        <section class="how-to-order-section" id="how-to-order">
+
+            <div class="section-heading">
+
+                <span class="section-label">SIMPLE & CONVENIENT</span>
+
+                <h2>
+                    How to
+                    <span>Order.</span>
+                </h2>
+
+                <p>
+                    Getting your favourite meals from Aduke's Kitchen
+                    is simple. Just follow these four steps.
+                </p>
+
+            </div>
+
+            <div class="order-steps">
+
+                <div class="order-step">
+                    <span class="step-number">01</span>
+                    <div class="step-icon">☷</div>
+                    <h3>Explore the Menu</h3>
+                    <p>Browse our menu and discover the meals you would love to enjoy.</p>
+                </div>
+
+                <div class="order-step">
+                    <span class="step-number">02</span>
+                    <div class="step-icon">＋</div>
+                    <h3>Choose Your Meals</h3>
+                    <p>Select your food, choose the number of plates and add each item to your basket.</p>
+                </div>
+
+                <div class="order-step">
+                    <span class="step-number">03</span>
+                    <div class="step-icon">🛒</div>
+                    <h3>Review Your Order</h3>
+                    <p>Open My Order to check your selections, quantities and order total.</p>
+                </div>
+
+                <div class="order-step">
+                    <span class="step-number">04</span>
+                    <div class="step-icon">↗</div>
+                    <h3>Checkout on WhatsApp</h3>
+                    <p>Continue to checkout and send your order directly to Aduke's Kitchen on WhatsApp.</p>
+                </div>
+
+            </div>
+
+            <a href="#menu" class="primary-button">
+                Start Ordering ↗
+            </a>
+
+        </section>
+
+        <!-- SPECIAL OFFERS -->
+        <section class="offers-section" id="offers">
+
+            <div class="offers-content">
+
+                <span class="section-label">SOMETHING SPECIAL</span>
+
+                <h2>
+                    Good Food.
+                    <span>Better Moments.</span>
+                </h2>
+
+                <p>
+                    Discover special meal combinations and
+                    exciting offers from Aduke's Kitchen.
+                </p>
+
+                <a href="#menu" class="primary-button">
+                    Explore Meals →
+                </a>
+
+            </div>
+
+            <div class="offers-decoration">✦</div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section" id="about">
+
+            <div class="about-image">
+                <img src="chicken-fries.webp" alt="Aduke's Kitchen meal">
+            </div>
+
+            <div class="about-content">
+
+                <span class="section-label">A LITTLE ABOUT US</span>
+
+                <h2>
+                    More Than Just
+                    <span>A Meal.</span>
+                </h2>
+
+                <p>
+                    At Aduke's Kitchen, every meal is an opportunity
+                    to enjoy great food and memorable flavour.
+                    We bring together delicious favourites
+                    prepared with care.
+                </p>
+
+                <a href="#menu" class="secondary-button">
+                    Find Your Favourite →
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- CUSTOMER REVIEWS -->
+        <section class="reviews-section" id="reviews">
+
+            <div class="section-heading">
+
+                <span class="section-label">KIND WORDS</span>
+
+                <h2>
+                    What Our Customers
+                    <span>Say.</span>
+                </h2>
+
+                <p>Your experience matters to us.</p>
+
+            </div>
+
+            <div class="reviews-grid">
+
+                <div class="review-card">
+                    <span class="review-stars">★★★★★</span>
+                    <p>Delicious food and great flavour.</p>
+                    <h4>Customer review</h4>
+                </div>
+
+                <div class="review-card">
+                    <span class="review-stars">★★★★★</span>
+                    <p>A lovely place to satisfy your cravings.</p>
+                    <h4>Customer review</h4>
+                </div>
+
+                <div class="review-card">
+                    <span class="review-stars">★★★★★</span>
+                    <p>Great meals worth coming back for.</p>
+                    <h4>Customer review</h4>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section" id="contact">
+
+            <span class="section-label">LET'S GET YOU FED</span>
+
+            <h2>
+                Your Next Favourite
+                <span>Meal Awaits.</span>
+            </h2>
+
+            <p>
+                Choose your favourites and place your order
+                directly through WhatsApp.
+            </p>
+
+            <div class="contact-buttons">
+
+                <a href="#menu" class="primary-button">
+                    Start Your Order ↗
+                </a>
+
+                <a href="tel:+2348079204808" class="secondary-button">
+                    Call Us
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- SHOPPING CART -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-panel" id="cartPanel">
+
+        <div class="cart-header">
+
+            <div>
+                <span class="section-label">YOUR SELECTION</span>
+                <h2>My Order</h2>
+            </div>
+
+            <button id="closeCart" aria-label="Close basket">✕</button>
+
+        </div>
+
+        <div class="cart-items" id="cartItems">
+
+            <div class="cart-empty" id="cartEmpty">
+                <span>🛒</span>
+                <h3>Your basket is empty.</h3>
+                <p>Add something delicious from our menu.</p>
+            </div>
+
+        </div>
+
+        <div class="cart-footer">
+
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">₦0</strong>
+            </div>
+
+            <button class="checkout-button" id="checkoutButton">
+                Continue to Checkout ↗
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- CUSTOMER CHECKOUT FORM -->
+    <div class="checkout-overlay" id="checkoutOverlay">
+
+        <div class="checkout-modal">
+
+            <div class="checkout-modal-header">
+
+                <div>
+                    <span class="section-label">ALMOST THERE</span>
+                    <h2>Complete Your Order</h2>
+                    <p>Tell us where to send your meal.</p>
+                </div>
+
+                <button type="button" id="closeCheckout" aria-label="Close checkout">
+                    ✕
+                </button>
+
+            </div>
+
+            <form id="checkoutForm">
+
+                <div class="checkout-field">
+
+                    <label for="customerName">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="customerName"
+                        name="customerName"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+                <div class="checkout-field">
+
+                    <label for="customerPhone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="customerPhone"
+                        name="customerPhone"
+                        placeholder="Enter your phone number"
+                        autocomplete="tel"
+                        required
+                    >
+
+                </div>
+
+                <div class="checkout-field">
+
+                    <label for="orderType">How would you like to receive your order?</label>
+
+                    <select id="orderType" name="orderType" required>
+
+                        <option value="">Choose an option</option>
+                        <option value="Delivery">Delivery</option>
+                        <option value="Collection">Collection</option>
+
+                    </select>
+
+                </div>
+
+                <div class="checkout-field">
+
+                    <label for="customerAddress">Delivery Address / Collection Location</label>
+
+                    <textarea
+                        id="customerAddress"
+                        name="customerAddress"
+                        placeholder="Enter your address or preferred collection location"
+                        rows="3"
+                        required
+                    ></textarea>
+
+                </div>
+
+                <div class="checkout-field">
+
+                    <label for="orderNote">Additional Instructions (Optional)</label>
+
+                    <textarea
+                        id="orderNote"
+                        name="orderNote"
+                        placeholder="Any extra instructions for your order?"
+                        rows="2"
+                    ></textarea>
+
+                </div>
+
+                <div class="checkout-actions">
+
+                    <button type="button" class="secondary-button" id="cancelCheckout">
+                        Back to Basket
+                    </button>
+
+                    <button type="submit" class="checkout-button">
+                        Continue to WhatsApp ↗
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="#contact"
+        class="whatsapp-float"
+        aria-label="Contact Aduke's Kitchen on WhatsApp">
+        <span>✆</span>
+    </a>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <img src="aduke-logo.png" alt="Aduke's Kitchen logo">
+
+                <p>
+                    Good food. Great mood.
+                    Every meal, a special experience.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Explore</h3>
+
+                <a href="#home">Home</a>
+                <a href="#menu">Our Menu</a>
+                <a href="#how-to-order">How to Order</a>
+                <a href="#about">Our Story</a>
+                <a href="#offers">Specials</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Locations</h3>
+
+                <p>Ilorin</p>
+                <p>Malete</p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Get in Touch</h3>
+
+                <a href="tel:+2348079204808">Call Us</a>
+                <a href="#contact">Contact Us</a>
+                <a href="#menu">Place an Order</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Aduke's Kitchen. All rights reserved.</p>
+            <span>MADE WITH FLAVOUR ✦</span>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
